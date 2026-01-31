@@ -1,6 +1,7 @@
 # Deploy Nodejs project to Amazon EC2 with Github Actions
 
 ## After successfully connecting github to remote server follow this commands
+## Setup github runner on powershell with command it provided.
 
 ### Step 1: Update Package Repositories
 
